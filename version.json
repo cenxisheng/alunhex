@@ -1,11 +1,11 @@
 {
-  "version": "2.0.9",
-  "url": "https://alunhex.pages.dev/api/downloads/v2.0.9/AlunHex-2.0.9.zip",
-  "notes": "2.0 补丁 9：修复打完游戏返回结算时客户端卡顿、关闭选人队友评级后备战席与出装浮窗闪烁、进化装备或跳过前三件不出后续推荐、选人最后几秒偶发来不及导装、战后牌运评价缺失与四选一深扫漏认；优化认牌速度与 4K 画面占用、不玩游戏自动深度省电、局内全程静默不抢网、更新小补丁瘦身近九成且防代理绕路。",
+  "version": "2.0.10",
+  "url": "https://alunhex.pages.dev/api/downloads/v2.0.10/AlunHex-2.0.10.zip",
+  "notes": "2.0 补丁 10：彻底修复海克斯三选一结束后卡面评级条永久停留在屏幕中间、局内浮窗同步卡死切屏不收起的问题，并新增异常自动收起兜底；根据玩家反馈将备战席一键换人调整为默认关闭（老用户升级后自动安全关闭，如需使用可随时在设置中手动开启），首次打开面板右上角弹出一次性安全提醒；同步优化桌面端击杀榜英雄插画排版与对局记录上传稳定性，内置最新 16.23 满血数据（3,783 万场）。",
   "mandatory": false,
-  "published_at": "2026-11-28 23:07",
-  "setup_url": "https://alunhex.pages.dev/api/downloads/v2.0.9/AlunHex-Setup-2.0.9.exe",
+  "published_at": "2026-12-08 20:43",
+  "setup_url": "https://alunhex.pages.dev/api/downloads/v2.0.10/AlunHex-Setup-2.0.10.exe",
   "auto_patch": {
-    "rollout_bp": 3000
+    "rollout_bp": 10000
   }
 }
