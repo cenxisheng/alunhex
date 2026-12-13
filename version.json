@@ -1,10 +1,10 @@
 {
-  "version": "2.0.10",
-  "url": "https://alunhex.pages.dev/api/downloads/v2.0.10/AlunHex-2.0.10.zip",
-  "notes": "2.0 补丁 10：彻底修复海克斯三选一结束后卡面评级条永久停留在屏幕中间、局内浮窗同步卡死切屏不收起的问题，并新增异常自动收起兜底；根据玩家反馈将备战席一键换人调整为默认关闭（老用户升级后自动安全关闭，如需使用可随时在设置中手动开启），首次打开面板右上角弹出一次性安全提醒；同步优化桌面端击杀榜英雄插画排版与对局记录上传稳定性，内置最新 16.23 满血数据（3,783 万场）。",
+  "version": "2.0.11",
+  "url": "https://alunhex.pages.dev/api/downloads/v2.0.11/AlunHex-2.0.11.zip",
+  "notes": "2.0 补丁 11：全新上线「2026 海克斯大乱斗年度总结」（支持一键生成 3:4 精华短图与完整长图，含独家击杀榜荣誉板与满 4 卡优先牌运鉴定，并支持查好友年度战报）；彻底解决软件连续挂机数小时后界面越用越卡的问题，切进游戏与后台待机更轻快省电；全站升级顺滑弹簧动效（左侧导航滑块、页签胶囊、抽屉展开、柔和换肤与滚屏数字动画，均受「关闭动画」一键总控）；内置最新 16.24 满血数据（1,375 万场，融合 47.5 万局国服海斗实测样本）。",
   "mandatory": false,
-  "published_at": "2026-12-08 20:43",
-  "setup_url": "https://alunhex.pages.dev/api/downloads/v2.0.10/AlunHex-Setup-2.0.10.exe",
+  "published_at": "2026-12-13 17:57",
+  "setup_url": "https://alunhex.pages.dev/api/downloads/v2.0.11/AlunHex-Setup-2.0.11.exe",
   "auto_patch": {
     "rollout_bp": 10000
   }
